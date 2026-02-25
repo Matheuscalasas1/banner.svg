@@ -1,0 +1,102 @@
+<svg fill="none" viewBox="0 0 800 400" width="800" height="400" xmlns="http://www.w3.org/2000/svg">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>
+        .container {
+          background: radial-gradient(circle at center, #0d1117 0%, #000000 100%);
+          width: 800px;
+          height: 400px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+          color: white;
+          overflow: hidden;
+          position: relative;
+        }
+
+        .star {
+          position: absolute;
+          background: white;
+          border-radius: 50%;
+          opacity: 0.5;
+          animation: twinkle var(--duration) infinite ease-in-out;
+        }
+
+        @keyframes twinkle {
+          0%, 100% { opacity: 0.3; transform: scale(1); }
+          50% { opacity: 1; transform: scale(1.2); }
+        }
+
+        .orbit {
+          position: absolute;
+          border: 1px solid rgba(255, 255, 255, 0.1);
+          border-radius: 50%;
+          transform: rotateX(75deg);
+        }
+
+        .tech-node {
+          position: absolute;
+          padding: 4px 10px;
+          background: rgba(0, 0, 0, 0.6);
+          border: 1px solid currentColor;
+          border-radius: 20px;
+          font-size: 12px;
+          font-weight: bold;
+          animation: float 4s infinite ease-in-out;
+        }
+
+        @keyframes float {
+          0%, 100% { transform: translateY(0); }
+          50% { transform: translateY(-10px); }
+        }
+
+        .center-v {
+          z-index: 10;
+          text-align: center;
+        }
+
+        .center-v h1 { margin: 0; font-size: 28px; letter-spacing: 2px; }
+        .center-v p { margin: 5px 0; color: #8b949e; font-size: 14px; }
+
+        .core {
+          width: 60px;
+          height: 60px;
+          background: #58a6ff;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          box-shadow: 0 0 30px #58a6ff;
+          margin-bottom: 15px;
+          font-size: 24px;
+          font-weight: bold;
+        }
+      </style>
+
+      <div class="container">
+        <div class="star" style="top: 20%; left: 10%; width: 2px; height: 2px; --duration: 3s;"></div>
+        <div class="star" style="top: 60%; left: 80%; width: 3px; height: 3px; --duration: 5s;"></div>
+        <div class="star" style="top: 80%; left: 30%; width: 2px; height: 2px; --duration: 4s;"></div>
+        
+        <div class="orbit" style="width: 500px; height: 500px;"></div>
+        <div class="orbit" style="width: 700px; height: 700px;"></div>
+
+        <div class="center-v">
+          <div style="display: flex; justify-content: center;">
+            <div class="core">M</div>
+          </div>
+          <h1>Matheus Calasas</h1>
+          <p>Fullstack Developer | Tech Enthusiast</p>
+        </div>
+
+        <div class="tech-node" style="top: 150px; left: 120px; color: #61dafb; animation-delay: 0s;">React</div>
+        <div class="tech-node" style="top: 80px; left: 500px; color: #3178c6; animation-delay: 1s;">TypeScript</div>
+        <div class="tech-node" style="top: 280px; left: 200px; color: #f7df1e; animation-delay: 2s;">JavaScript</div>
+        <div class="tech-node" style="top: 300px; left: 550px; color: #47a248; animation-delay: 1.5s;">Node.js</div>
+        <div class="tech-node" style="top: 100px; left: 300px; color: #007396; animation-delay: 0.5s;">Java</div>
+      </div>
+    </div>
+  </foreignObject>
+</svg>
